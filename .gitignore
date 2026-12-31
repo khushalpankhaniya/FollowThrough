@@ -1,0 +1,29 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Dependencies & build outputs
+node_modules/
+dist/
+dist-ssr/
+build/
+.expo/
+*.apk
+*.aab
+*.jks
+*.keystore
+*.tsbuildinfo
+
+# Logs & caches
+*.log
+.eslintcache
+.vitest/
+coverage/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
